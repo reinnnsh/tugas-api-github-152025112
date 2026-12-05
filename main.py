@@ -22,7 +22,7 @@ def tampilkan_profil(data):
     print(f"Following        : {data.get('following', 0)}")
     print(f"Dibuat pada      : {data.get('created_at', '-')}")
 
-    def ambil_repo(username):
+def ambil_repo(username):
     url = f"https://api.github.com/users/{username}/repos"
     try:
         response = requests.get(url, timeout=10)
